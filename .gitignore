@@ -26,3 +26,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Scratch work: scripts, logs, harnesses (never committed)
+dev-work/
+.claude/settings.local.json
